@@ -1,0 +1,6 @@
+{
+  "name": "ClaimGuard AI",
+  "description": "Ultra-secure, hitech denial intelligence agent for US Healthcare claims. Analyzes root causes, executes deep research on Medicare/Govt databases using Gemini Search grounding, and builds predictive rules to prevent future claim rejections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
